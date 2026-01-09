@@ -1,0 +1,173 @@
+/* Custom styles for react-phone-input-2 to match site identity */
+
+.phone-input-wrapper {
+  direction: ltr;
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+}
+
+.phone-input-container {
+  position: relative;
+}
+
+/* Flag dropdown */
+.phone-input-container .react-tel-input .flag-dropdown {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-right: none;
+  border-radius: 0.75rem 0 0 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.phone-input-container .react-tel-input .flag-dropdown.open {
+  border-color: #0f5132;
+  background: white;
+  border-radius: 0.75rem 0 0 0.75rem;
+}
+
+.phone-input-container .react-tel-input .flag-dropdown:hover {
+  border-color: #0f5132;
+}
+
+.phone-input-container .react-tel-input .flag-dropdown.open .selected-flag {
+  background: white;
+  border-radius: 0.75rem 0 0 0.75rem;
+}
+
+.phone-input-container .react-tel-input .selected-flag {
+  width: 60px;
+  height: 100%;
+  padding: 0 0 0 12px;
+  border-radius: 0.75rem 0 0 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.phone-input-container .react-tel-input .selected-flag:hover {
+  background: #f3f4f6;
+}
+
+/* Flag styling - preserve original sprite sheet from react-phone-input-2 */
+.phone-input-container .react-tel-input .selected-flag .flag {
+  margin-right: 8px !important;
+  width: 20px !important;
+  height: 15px !important;
+  /* DO NOT override background-image or background-size - let library handle it */
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1) !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
+/* Improve flag display in dropdown - preserve original sprite sheet */
+.phone-input-dropdown .country .flag {
+  width: 24px !important;
+  height: 18px !important;
+  margin-right: 12px !important;
+  /* DO NOT override background-image or background-size - let library handle it */
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15) !important;
+  flex-shrink: 0 !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+}
+
+.phone-input-container .react-tel-input .selected-flag .arrow {
+  display: none;
+}
+
+/* Input field */
+.phone-input-field {
+  width: 100% !important;
+  height: 48px !important;
+  padding: 0 16px 0 70px !important;
+  border: 2px solid #e5e7eb !important;
+  border-left: none !important;
+  border-radius: 0 0.75rem 0.75rem 0 !important;
+  font-size: 16px !important;
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif !important;
+  background: white !important;
+  color: #111827 !important;
+  transition: all 0.2s ease !important;
+  direction: ltr !important;
+  text-align: left !important;
+  box-shadow: none !important;
+}
+
+.phone-input-field:focus {
+  outline: none !important;
+  border-color: #0f5132 !important;
+  box-shadow: 0 0 0 3px rgba(15, 81, 50, 0.1) !important;
+}
+
+.phone-input-field:hover {
+  border-color: #d1d5db !important;
+}
+
+/* Dropdown */
+.phone-input-dropdown {
+  direction: ltr !important;
+  text-align: left !important;
+  margin: 4px 0 0 0 !important;
+  padding: 8px 0 !important;
+  border: 2px solid #0f5132 !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+  background: white !important;
+  max-height: 350px !important;
+  overflow-y: auto !important;
+  z-index: 9999 !important;
+  position: absolute !important;
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif !important;
+}
+
+/* Hide search box */
+.phone-input-dropdown .country-list .search-box {
+  display: none !important;
+}
+
+.phone-input-dropdown .country {
+  padding: 12px 16px !important;
+  font-family: 'Cairo', 'Tajawal', Arial, sans-serif !important;
+  transition: all 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+}
+
+.phone-input-dropdown .country:hover {
+  background: linear-gradient(to right, #0f5132, #157347) !important;
+  color: white !important;
+}
+
+.phone-input-dropdown .country.highlight {
+  background: linear-gradient(to right, #0f5132, #157347) !important;
+  color: white !important;
+}
+
+/* Hide search box completely */
+.phone-input-search,
+.phone-input-dropdown .search-box {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Error state */
+.phone-input-container.error .react-tel-input .flag-dropdown,
+.phone-input-container.error .phone-input-field {
+  border-color: #ef4444 !important;
+}
+
+.phone-input-container.error .phone-input-field:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+}
+

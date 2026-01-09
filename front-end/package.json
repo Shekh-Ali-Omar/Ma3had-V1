@@ -1,0 +1,33 @@
+{
+  "name": "ma3had-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Ma3had Al-Imam Al-Shatibi",
+  "private": true,
+  "dependencies": {
+    "aos": "^2.3.4",
+    "axios": "^1.5.1",
+    "browser-image-compression": "^2.0.2",
+    "framer-motion": "^10.16.4",
+    "react": "^18.2.0",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^18.2.0",
+    "react-easy-crop": "^5.5.6",
+    "react-icons": "^4.11.0",
+    "react-phone-input-2": "^2.15.1",
+    "react-router-dom": "^6.16.0",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "vite": "^4.5.14"
+  },
+  "scripts": {
+    "dev": "npx vite",
+    "build": "npx vite build",
+    "preview": "npx vite preview"
+  }
+}
